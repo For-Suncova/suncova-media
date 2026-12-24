@@ -1,0 +1,1199 @@
+[
+{
+"name": "2026-12-25_suncova_xmas-odd",
+"account": "fun",
+"style": "odd",
+"label": "Merry Christmas",
+"hook": "Find the odd one out. Christmas edition",
+"reveal": "Found all 3? Send this to your Christmas crew",
+"palette": [
+"#c1121f",
+"#2d6a4f",
+"#e9c46a",
+"#f1faee",
+"#264653"
+],
+"levels": [
+{
+"base": "🎄",
+"odd": "🌲",
+"grid": [
+6,
+7
+],
+"secs": 4.0,
+"tag": "EASY"
+},
+{
+"base": "🎅",
+"odd": "🤶",
+"grid": [
+7,
+9
+],
+"secs": 4.5,
+"tag": "MEDIUM"
+},
+{
+"base": "⛄",
+"odd": "☃",
+"grid": [
+8,
+10
+],
+"secs": 5.0,
+"tag": "HARD"
+}
+]
+},
+{
+"name": "2026-12-25_colors_pause-xmas-trip",
+"account": "colors",
+"style": "pause",
+"label": "Pause challenge",
+"hook": "Pause to find where you spend next Christmas",
+"reveal": "Where did you land? Comment below",
+"music": "playful",
+"palette": [
+"#c1121f",
+"#2d6a4f",
+"#e9c46a",
+"#f1faee",
+"#264653"
+],
+"items": [
+[
+"🦌",
+"Lapland",
+"Reindeer and northern lights"
+],
+[
+"🎻",
+"Vienna",
+"Markets and mulled wine"
+],
+[
+"🗽",
+"New York",
+"The big Rockefeller tree"
+],
+[
+"🥨",
+"Strasbourg",
+"The capital of Christmas"
+],
+[
+"🍁",
+"Quebec",
+"A snowy old town"
+],
+[
+"🗼",
+"Tokyo",
+"Lights on every street"
+],
+[
+"🏖",
+"Sydney",
+"Christmas on the beach"
+],
+[
+"🏰",
+"Prague",
+"Old Town Square market"
+],
+[
+"🌋",
+"Iceland",
+"13 Yule Lads"
+],
+[
+"🏔",
+"Zermatt",
+"A chalet in the snow"
+],
+[
+"🌴",
+"Rio",
+"A summer Christmas"
+],
+[
+"🎄",
+"Home",
+"Pyjamas and the sofa"
+]
+]
+},
+{
+"name": "2026-12-26_suncova_guess-sound",
+"account": "fun",
+"style": "sound",
+"label": "Guess the sound",
+"hook": "Guess the animal from its sound. Sound on!",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"sound": "sounds/owl.mp3",
+"options": [
+[
+"🐺",
+"Wolf"
+],
+[
+"🦉",
+"Owl"
+],
+[
+"🐸",
+"Frog"
+]
+],
+"answer": 1
+},
+{
+"sound": "sounds/lion.mp3",
+"options": [
+[
+"🐻",
+"Bear"
+],
+[
+"🐯",
+"Tiger"
+],
+[
+"🦁",
+"Lion"
+]
+],
+"answer": 2
+},
+{
+"sound": "sounds/rooster.mp3",
+"options": [
+[
+"🐓",
+"Rooster"
+],
+[
+"🦆",
+"Duck"
+],
+[
+"🦃",
+"Turkey"
+]
+],
+"answer": 0
+},
+{
+"sound": "sounds/wolf.mp3",
+"options": [
+[
+"🐶",
+"Dog"
+],
+[
+"🐺",
+"Wolf"
+],
+[
+"🦊",
+"Fox"
+]
+],
+"answer": 1
+}
+]
+},
+{
+"name": "2026-12-26_colors_number-plates",
+"account": "colors",
+"style": "plates",
+"label": "Colour vision",
+"hook": "What number do you see? Only 1% see all 4",
+"reveal": "How many did you see? Just for fun, not a medical test",
+"music": "playful",
+"palette": [
+"#e07a3f",
+"#7fb069",
+"#c98b4a",
+"#9aa65a",
+"#a9a0bc"
+],
+"plates": [
+{
+"number": "8",
+"level": "easy"
+},
+{
+"number": "29",
+"level": "medium"
+},
+{
+"number": "57",
+"level": "hard"
+},
+{
+"number": "3",
+"level": "expert",
+"secs": 4.5
+}
+]
+},
+{
+"name": "2026-12-27_suncova_pause-winter-animal",
+"account": "fun",
+"style": "pause",
+"label": "Pause challenge",
+"hook": "Pause to find your winter animal",
+"reveal": "What did you get? Comment below",
+"music": "playful",
+"palette": [
+"#457b9d",
+"#a8dadc",
+"#f1faee",
+"#e63946",
+"#1d3557"
+],
+"items": [
+[
+"🐧",
+"Penguin",
+"Slides through life"
+],
+[
+"🦊",
+"Arctic fox",
+"Fluffy and clever"
+],
+[
+"🦌",
+"Reindeer",
+"Born for adventure"
+],
+[
+"🦉",
+"Snowy owl",
+"Quiet and wise"
+],
+[
+"🦭",
+"Seal",
+"Lazy beach days"
+],
+[
+"🐺",
+"Husky",
+"Zoomies in the snow"
+],
+[
+"🦔",
+"Hedgehog",
+"Sleeps until spring"
+],
+[
+"🐆",
+"Snow leopard",
+"Mysterious and cool"
+],
+[
+"🐻",
+"Bear",
+"Hibernation expert"
+],
+[
+"🐰",
+"Snow hare",
+"Cozy and quick"
+],
+[
+"🦢",
+"Swan",
+"Graceful in the cold"
+],
+[
+"🐂",
+"Yak",
+"Warmest coat in town"
+]
+]
+},
+{
+"name": "2026-12-27_colors_spot-diff-torii",
+"account": "colors",
+"style": "spotdiff",
+"label": "Spot the difference",
+"hook": "Find 4 differences in 12 seconds",
+"reveal": "How many did you find? Be honest",
+"music": "playful",
+"palette": [
+"#d1381e",
+"#1d1d1d",
+"#e9b44c",
+"#5c7a47",
+"#f4ede1"
+],
+"image": [
+"clips/pixabay_257872.mp4",
+4.0
+],
+"count": 4,
+"secs": 12
+},
+{
+"name": "2026-12-28_suncova_spot-diff-panda",
+"account": "fun",
+"style": "spotdiff",
+"label": "Spot the difference",
+"hook": "Find 4 differences. The panda is distracting",
+"reveal": "How many did you find? Tag someone who would get all 4",
+"music": "playful",
+"palette": [
+"#2d6a4f",
+"#f4ede1",
+"#e9c46a",
+"#95d5b2",
+"#264653"
+],
+"image": [
+"clips3/pixabay_272562.mp4",
+1.5
+],
+"count": 4,
+"secs": 12
+},
+{
+"name": "2026-12-28_colors_illusion-terraces",
+"account": "colors",
+"style": "afterimage",
+"label": "Eye trick",
+"hook": "Stare at the dot for 12 seconds. Don't blink",
+"reveal": "It's black and white now... or is it?",
+"reveal2": "Your brain painted it. Send this to a friend",
+"image": [
+"clips/pixabay_205742.mp4",
+3.0
+],
+"stare": 12,
+"music": "calm",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+]
+},
+{
+"name": "2026-12-29_suncova_emoji-animal-quiz",
+"account": "fun",
+"style": "quiz",
+"label": "Guess the animal",
+"hook": "Guess the animal from 3 emojis",
+"reveal": "How many did you get out of 5?",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"emojis": [
+"🍯",
+"🌲",
+"💤"
+],
+"answer": "Bear"
+},
+{
+"emojis": [
+"🥕",
+"🌱",
+"👂"
+],
+"answer": "Rabbit"
+},
+{
+"emojis": [
+"🌳",
+"🍃",
+"😴"
+],
+"answer": "Koala"
+},
+{
+"emojis": [
+"🌊",
+"🦷",
+"🐟"
+],
+"answer": "Shark"
+},
+{
+"emojis": [
+"🧶",
+"📦",
+"🥛"
+],
+"answer": "Cat"
+}
+]
+},
+{
+"name": "2026-12-29_colors_emoji-city-quiz",
+"account": "colors",
+"style": "quiz",
+"label": "Guess the city",
+"hook": "Guess the city from 3 emojis",
+"reveal": "How many did you get out of 5?",
+"music": "playful",
+"rounds": [
+{
+"emojis": [
+"🍺",
+"🥨",
+"🏰"
+],
+"answer": "Munich"
+},
+{
+"emojis": [
+"🚲",
+"🌷",
+"🧀"
+],
+"answer": "Amsterdam"
+},
+{
+"emojis": [
+"🌉",
+"🚋",
+"🍷"
+],
+"answer": "San Francisco"
+},
+{
+"emojis": [
+"🎰",
+"🌵",
+"💡"
+],
+"answer": "Las Vegas"
+},
+{
+"emojis": [
+"🐪",
+"🌴",
+"💎"
+],
+"answer": "Dubai"
+}
+],
+"palette": [
+"#264653",
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51"
+]
+},
+{
+"name": "2026-12-30_suncova_colour-test",
+"account": "fun",
+"style": "colour",
+"label": "Colour test",
+"hook": "Find the different colour. Level 5 is almost impossible",
+"reveal": "What level did you reach? Tag someone to beat you",
+"music": "playful",
+"levels": [
+{
+"n": 2,
+"delta": 60,
+"color": "#f4a261"
+},
+{
+"n": 3,
+"delta": 36,
+"color": "#2a9d8f"
+},
+{
+"n": 4,
+"delta": 22,
+"color": "#e63946"
+},
+{
+"n": 5,
+"delta": 13,
+"color": "#8ecae6",
+"secs": 3.0
+},
+{
+"n": 6,
+"delta": 8,
+"color": "#b5838d",
+"secs": 3.2
+}
+],
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+]
+},
+{
+"name": "2026-12-30_colors_find-odd-places",
+"account": "colors",
+"style": "odd",
+"label": "Spot it",
+"hook": "Find the odd one out. Level 3 is evil",
+"reveal": "How many did you find? Comment your score",
+"music": "playful",
+"palette": [
+"#264653",
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51"
+],
+"levels": [
+{
+"base": "🏰",
+"odd": "🏯",
+"grid": [
+6,
+7
+],
+"secs": 4.0,
+"tag": "EASY"
+},
+{
+"base": "🌋",
+"odd": "🗻",
+"grid": [
+7,
+9
+],
+"secs": 4.5,
+"tag": "MEDIUM"
+},
+{
+"base": "🌇",
+"odd": "🌆",
+"grid": [
+8,
+10
+],
+"secs": 5.0,
+"tag": "HARD"
+}
+]
+},
+{
+"name": "2026-12-31_suncova_pause-2027-animal",
+"account": "fun",
+"style": "pause",
+"label": "New Year's Eve",
+"hook": "Pause to find your animal for 2027",
+"reveal": "What's your 2027 animal? Comment below",
+"music": "playful",
+"palette": [
+"#e9c46a",
+"#264653",
+"#f4a261",
+"#2a9d8f",
+"#e76f51"
+],
+"items": [
+[
+"🦁",
+"Lion",
+"Big year, bold moves"
+],
+[
+"🐢",
+"Turtle",
+"Slow and steady wins"
+],
+[
+"🦋",
+"Butterfly",
+"Your big glow-up"
+],
+[
+"🐬",
+"Dolphin",
+"Fun all year long"
+],
+[
+"🐝",
+"Bee",
+"Busy and blooming"
+],
+[
+"🦉",
+"Owl",
+"Only wise choices"
+],
+[
+"🐨",
+"Koala",
+"More naps, less stress"
+],
+[
+"🦊",
+"Fox",
+"Clever money moves"
+],
+[
+"🐶",
+"Puppy",
+"New best friends"
+],
+[
+"🦅",
+"Eagle",
+"New heights"
+],
+[
+"🐘",
+"Elephant",
+"Strong and steady"
+],
+[
+"🦄",
+"Unicorn",
+"Pure magic"
+]
+]
+},
+{
+"name": "2026-12-31_colors_nye-colour-test",
+"account": "colors",
+"style": "colour",
+"label": "New Year's Eve",
+"hook": "Last test of 2026: find the different colour",
+"reveal": "What level did you reach? Comment before midnight",
+"music": "playful",
+"levels": [
+{
+"n": 2,
+"delta": 60,
+"color": "#e9c46a"
+},
+{
+"n": 3,
+"delta": 36,
+"color": "#7b2cbf"
+},
+{
+"n": 4,
+"delta": 22,
+"color": "#2a9d8f"
+},
+{
+"n": 5,
+"delta": 13,
+"color": "#e76f51",
+"secs": 3.0
+},
+{
+"n": 6,
+"delta": 8,
+"color": "#4361ee",
+"secs": 3.2
+}
+],
+"palette": [
+"#e9c46a",
+"#264653",
+"#f4a261",
+"#2a9d8f",
+"#e76f51"
+]
+},
+{
+"name": "2027-01-01_suncova_new-year-odd",
+"account": "fun",
+"style": "odd",
+"label": "Happy New Year",
+"hook": "First game of 2027: find the odd one out",
+"reveal": "Found all 3? Good luck for the whole year",
+"music": "playful",
+"palette": [
+"#e9c46a",
+"#264653",
+"#f4a261",
+"#2a9d8f",
+"#e76f51"
+],
+"levels": [
+{
+"base": "🎉",
+"odd": "🎊",
+"grid": [
+6,
+7
+],
+"secs": 4.0,
+"tag": "EASY"
+},
+{
+"base": "🥂",
+"odd": "🍾",
+"grid": [
+7,
+9
+],
+"secs": 4.5,
+"tag": "MEDIUM"
+},
+{
+"base": "🎆",
+"odd": "🎇",
+"grid": [
+8,
+10
+],
+"secs": 5.0,
+"tag": "HARD"
+}
+]
+},
+{
+"name": "2027-01-01_colors_2027-plates",
+"account": "colors",
+"style": "plates",
+"label": "Happy New Year",
+"hook": "What numbers do you see? Only 1% see all 4",
+"reveal": "How many did you see? Just for fun, not a medical test",
+"music": "playful",
+"palette": [
+"#d1495b",
+"#66a182",
+"#edae49",
+"#8d96a3",
+"#00798c"
+],
+"plates": [
+{
+"number": "20",
+"level": "easy"
+},
+{
+"number": "27",
+"level": "medium"
+},
+{
+"number": "1",
+"level": "hard"
+},
+{
+"number": "96",
+"level": "expert",
+"secs": 4.5
+}
+]
+},
+{
+"name": "2027-01-02_colors_spot-diff-lanterns",
+"account": "colors",
+"style": "spotdiff",
+"label": "Spot the difference",
+"hook": "Find 4 differences in 12 seconds",
+"reveal": "How many did you find? Send this to your sharpest friend",
+"music": "playful",
+"palette": [
+"#d1381e",
+"#1d1d1d",
+"#e9b44c",
+"#5c7a47",
+"#f4ede1"
+],
+"image": [
+"clips/pixabay_251015.mp4",
+3.0
+],
+"count": 4,
+"secs": 12
+},
+{
+"name": "2027-01-03_suncova_spot-diff-owl",
+"account": "fun",
+"style": "spotdiff",
+"label": "Spot the difference",
+"hook": "Find 4 differences before the owl blinks",
+"reveal": "How many did you find? Tag your most observant friend",
+"music": "playful",
+"palette": [
+"#bc6c25",
+"#f4ede1",
+"#dda15e",
+"#606c38",
+"#283618"
+],
+"image": [
+"clips3/pixabay_134476.mp4",
+4.0
+],
+"count": 4,
+"secs": 12
+},
+{
+"name": "2027-01-03_colors_illusion-london",
+"account": "colors",
+"style": "afterimage",
+"label": "Eye trick",
+"hook": "Stare at the dot for 12 seconds. Don't blink",
+"reveal": "It's black and white now... or is it?",
+"reveal2": "Your brain painted it. Send this to a friend",
+"image": [
+"clips/pixabay_202368.mp4",
+3.0
+],
+"stare": 12,
+"music": "calm",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+]
+},
+{
+"name": "2027-01-04_suncova_emoji-animal-quiz-2",
+"account": "fun",
+"style": "quiz",
+"label": "Guess the animal",
+"hook": "Guess the animal from 3 emojis. Round 5 is tricky",
+"reveal": "How many did you get out of 5?",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"emojis": [
+"🎋",
+"🍃",
+"🐾"
+],
+"answer": "Panda"
+},
+{
+"emojis": [
+"🌙",
+"🦇",
+"🍌"
+],
+"answer": "Fruit bat"
+},
+{
+"emojis": [
+"🦴",
+"🎾",
+"🏡"
+],
+"answer": "Dog"
+},
+{
+"emojis": [
+"❄",
+"🐟",
+"🧊"
+],
+"answer": "Penguin"
+},
+{
+"emojis": [
+"🌵",
+"💧",
+"🐫"
+],
+"answer": "Camel"
+}
+]
+},
+{
+"name": "2027-01-04_colors_pause-dream-view",
+"account": "colors",
+"style": "pause",
+"label": "Pause challenge",
+"hook": "Pause to find the view from your dream home",
+"reveal": "What's your view? Comment below",
+"music": "playful",
+"items": [
+[
+"🌊",
+"Ocean",
+"Waves every morning"
+],
+[
+"🏔",
+"Mountains",
+"Snowy peaks at sunrise"
+],
+[
+"🌲",
+"Forest",
+"Quiet pines and fog"
+],
+[
+"🏙",
+"City",
+"Lights all night"
+],
+[
+"🌾",
+"Countryside",
+"Fields to the horizon"
+],
+[
+"🏝",
+"Island",
+"Turquoise all around"
+],
+[
+"🌋",
+"Volcano",
+"Iceland drama"
+],
+[
+"🌸",
+"Garden",
+"Blossoms in spring"
+],
+[
+"🏜",
+"Desert",
+"Endless golden dunes"
+],
+[
+"🌌",
+"Night sky",
+"Stars, no streetlights"
+],
+[
+"🛶",
+"Lake",
+"Still water, no noise"
+],
+[
+"🍇",
+"Vineyard",
+"Sunsets in Tuscany"
+]
+],
+"palette": [
+"#2a9d8f",
+"#8ecae6",
+"#e9c46a",
+"#f4a261",
+"#264653"
+]
+},
+{
+"name": "2027-01-05_suncova_find-hidden-frog",
+"account": "fun",
+"style": "odd",
+"label": "Spot it",
+"hook": "There's a frog hiding in here. Can you find it?",
+"reveal": "Found all 3? Send this to someone who won't",
+"music": "playful",
+"palette": [
+"#2d6a4f",
+"#95d5b2",
+"#e9c46a",
+"#f4a261",
+"#264653"
+],
+"levels": [
+{
+"base": "🍀",
+"odd": "🐸",
+"grid": [
+6,
+7
+],
+"secs": 4.0,
+"tag": "EASY"
+},
+{
+"base": "🌿",
+"odd": "🐸",
+"grid": [
+7,
+9
+],
+"secs": 4.5,
+"tag": "MEDIUM"
+},
+{
+"base": "🥒",
+"odd": "🐸",
+"grid": [
+8,
+10
+],
+"secs": 5.0,
+"tag": "SNEAKY"
+}
+]
+},
+{
+"name": "2027-01-05_colors_find-odd-nature",
+"account": "colors",
+"style": "odd",
+"label": "Spot it",
+"hook": "Find the odd one out. Only 1 in 10 gets level 3",
+"reveal": "Did you get level 3? Be honest",
+"music": "playful",
+"palette": [
+"#e76f51",
+"#f4a261",
+"#e9c46a",
+"#2a9d8f",
+"#264653"
+],
+"levels": [
+{
+"base": "🌸",
+"odd": "🌺",
+"grid": [
+6,
+7
+],
+"secs": 4.0,
+"tag": "EASY"
+},
+{
+"base": "🍁",
+"odd": "🍂",
+"grid": [
+7,
+9
+],
+"secs": 4.5,
+"tag": "MEDIUM"
+},
+{
+"base": "🌕",
+"odd": "🌝",
+"grid": [
+8,
+10
+],
+"secs": 5.0,
+"tag": "HARD"
+}
+]
+},
+{
+"name": "2027-01-02_suncova_guess-sound-2",
+"account": "fun",
+"style": "sound",
+"label": "Guess the sound",
+"hook": "Guess the animal from its sound. Round 4 fools everyone",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#e76f51",
+"#f4a261",
+"#e9c46a",
+"#2a9d8f",
+"#264653"
+],
+"rounds": [
+{
+"sound": "sounds/elephant.mp3",
+"options": [
+[
+"🦏",
+"Rhino"
+],
+[
+"🐘",
+"Elephant"
+],
+[
+"🦛",
+"Hippo"
+]
+],
+"answer": 1
+},
+{
+"sound": "sounds/horse.mp3",
+"options": [
+[
+"🐴",
+"Horse"
+],
+[
+"🦌",
+"Deer"
+],
+[
+"🦓",
+"Zebra"
+]
+],
+"answer": 0
+},
+{
+"sound": "sounds/cow.mp3",
+"options": [
+[
+"🐑",
+"Sheep"
+],
+[
+"🐐",
+"Goat"
+],
+[
+"🐄",
+"Cow"
+]
+],
+"answer": 2
+},
+{
+"sound": "sounds/duck.mp3",
+"options": [
+[
+"🦢",
+"Swan"
+],
+[
+"🦆",
+"Duck"
+],
+[
+"🐦",
+"Bird"
+]
+],
+"answer": 1
+}
+]
+}
+]

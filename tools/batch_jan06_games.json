@@ -1,0 +1,1374 @@
+[
+{
+"name": "2027-01-06_suncova_speed-race",
+"account": "fun",
+"style": "race",
+"mode": "race",
+"label": "Speed race",
+"pill": "PICK YOUR RUNNER",
+"hook": "Animal race at real top speeds. Pick your winner before they start",
+"reveal": "Did your pick win? The house cat beats Usain Bolt",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"unit": "km/h",
+"items": [
+[
+"🐆",
+"Cheetah",
+110
+],
+[
+"🦌",
+"Pronghorn",
+88
+],
+[
+"🦁",
+"Lion",
+80
+],
+[
+"🐕",
+"Greyhound",
+72
+],
+[
+"🦘",
+"Kangaroo",
+71
+],
+[
+"🐎",
+"Racehorse",
+70
+],
+[
+"🐈",
+"House cat",
+48
+],
+[
+"🏃",
+"Usain Bolt",
+45
+]
+]
+},
+{
+"name": "2027-01-06_colors_number-plates-3",
+"account": "colors",
+"style": "plates",
+"label": "Colour vision",
+"hook": "What number do you see? Only 1% see all 4",
+"reveal": "How many did you see? Just for fun, not a medical test",
+"music": "playful",
+"palette": [
+"#e07a3f",
+"#7fb069",
+"#c98b4a",
+"#9aa65a",
+"#a9a0bc"
+],
+"plates": [
+{
+"number": "5",
+"level": "easy"
+},
+{
+"number": "16",
+"level": "medium"
+},
+{
+"number": "42",
+"level": "hard"
+},
+{
+"number": "7",
+"level": "expert",
+"secs": 4.5
+}
+]
+},
+{
+"name": "2027-01-07_suncova_zoom-animals",
+"account": "fun",
+"style": "zoom",
+"label": "Guess the close-up",
+"hook": "Guess the animal before it zooms out. Round 3 is hard",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"image": [
+"clips4/zebra.mp4",
+2.0
+],
+"focus": [
+0.38,
+0.5
+],
+"answer": "Zebra"
+},
+{
+"image": [
+"clips4/hamster.mp4",
+2.0
+],
+"focus": [
+0.55,
+0.35
+],
+"answer": "Hamster"
+},
+{
+"image": [
+"clips4/octopus.mp4",
+2.0
+],
+"focus": [
+0.5,
+0.45
+],
+"answer": "Octopus"
+}
+]
+},
+{
+"name": "2027-01-07_colors_zoom-places",
+"account": "colors",
+"style": "zoom",
+"label": "Guess the close-up",
+"hook": "Guess the place before it zooms out",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"image": [
+"clips4/santorini.mp4",
+2.0
+],
+"focus": [
+0.78,
+0.6
+],
+"answer": "Santorini"
+},
+{
+"image": [
+"clips4/neuschwanstein.mp4",
+2.0
+],
+"focus": [
+0.32,
+0.67
+],
+"answer": "Neuschwanstein"
+},
+{
+"image": [
+"clips4/opera.mp4",
+2.0
+],
+"focus": [
+0.39,
+0.6
+],
+"answer": "Sydney Opera House"
+}
+]
+},
+{
+"name": "2027-01-08_suncova_guess-sound-3",
+"account": "fun",
+"style": "sound",
+"label": "Guess the sound",
+"hook": "Guess the animal from its sound. Sound on!",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"sound": "sounds/cat.mp3",
+"options": [
+[
+"🐈",
+"Cat"
+],
+[
+"🐯",
+"Tiger"
+],
+[
+"🦊",
+"Fox"
+]
+],
+"answer": 0
+},
+{
+"sound": "sounds/frog.mp3",
+"options": [
+[
+"🦗",
+"Cricket"
+],
+[
+"🐸",
+"Frog"
+],
+[
+"🦆",
+"Duck"
+]
+],
+"answer": 1
+},
+{
+"sound": "sounds/pig.mp3",
+"options": [
+[
+"🐗",
+"Boar"
+],
+[
+"🐷",
+"Pig"
+],
+[
+"🐮",
+"Cow"
+]
+],
+"answer": 1
+},
+{
+"sound": "sounds/sheep.mp3",
+"options": [
+[
+"🐑",
+"Sheep"
+],
+[
+"🐐",
+"Goat"
+],
+[
+"🦙",
+"Llama"
+]
+],
+"answer": 0
+}
+]
+},
+{
+"name": "2027-01-08_colors_painting-quiz",
+"account": "colors",
+"style": "quiz",
+"label": "Guess the painting",
+"hook": "Guess the famous painting from 3 emojis",
+"reveal": "How many did you get out of 5?",
+"music": "playful",
+"palette": [
+"#264653",
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51"
+],
+"rounds": [
+{
+"emojis": [
+"🌌",
+"🌙",
+"🌀"
+],
+"answer": "The Starry Night"
+},
+{
+"emojis": [
+"👩",
+"😏",
+"🎨"
+],
+"answer": "Mona Lisa"
+},
+{
+"emojis": [
+"😱",
+"🌉",
+"🧡"
+],
+"answer": "The Scream"
+},
+{
+"emojis": [
+"🌻",
+"🏺",
+"💛"
+],
+"answer": "Sunflowers"
+},
+{
+"emojis": [
+"🌸",
+"💧",
+"🌿"
+],
+"answer": "Water Lilies"
+}
+]
+},
+{
+"name": "2027-01-09_suncova_pause-work-animal",
+"account": "fun",
+"style": "pause",
+"label": "Pause challenge",
+"hook": "Pause to find out what animal you are at work",
+"reveal": "Which one did you get? Tag your work bestie",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"items": [
+[
+"🦉",
+"Owl",
+"Night shift legend"
+],
+[
+"🐨",
+"Koala",
+"Always on lunch break"
+],
+[
+"🐝",
+"Bee",
+"Inbox zero, every day"
+],
+[
+"🦥",
+"Sloth",
+"Replies next week"
+],
+[
+"🐒",
+"Monkey",
+"Chaos in every meeting"
+],
+[
+"🐶",
+"Puppy",
+"Brings snacks for all"
+],
+[
+"🦊",
+"Fox",
+"Knows all the gossip"
+],
+[
+"🐢",
+"Turtle",
+"Slow but never wrong"
+],
+[
+"🦁",
+"Lion",
+"Secretly the boss"
+],
+[
+"🐱",
+"Cat",
+"Ignores all emails"
+],
+[
+"🦜",
+"Parrot",
+"Repeats the boss"
+],
+[
+"🐻",
+"Bear",
+"Coffee first, talk later"
+]
+]
+},
+{
+"name": "2027-01-09_colors_tallest-landmarks",
+"account": "colors",
+"style": "race",
+"mode": "bars",
+"label": "Height race",
+"pill": "GUESS THE TALLEST",
+"hook": "Which landmark is the tallest? Guess before the bars stop",
+"reveal": "Did you guess right? Comment the one that surprised you",
+"music": "playful",
+"palette": [
+"#e76f51",
+"#f4a261",
+"#e9c46a",
+"#2a9d8f",
+"#264653",
+"#8ab17d",
+"#b56576"
+],
+"unit": "metres",
+"items": [
+[
+"🕌",
+"Taj Mahal",
+73
+],
+[
+"🗽",
+"Statue of Liberty",
+93
+],
+[
+"🔺",
+"Great Pyramid",
+139
+],
+[
+"🗼",
+"Eiffel Tower",
+330
+],
+[
+"🏢",
+"Empire State",
+443
+],
+[
+"📡",
+"CN Tower",
+553
+],
+[
+"🏢",
+"Burj Khalifa",
+828
+]
+]
+},
+{
+"name": "2027-01-10_suncova_spot-diff-raccoon",
+"account": "fun",
+"style": "spotdiff",
+"label": "Spot the difference",
+"hook": "Find 4 differences before the raccoon steals one",
+"reveal": "How many did you spot? Tag your sharpest friend",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"image": [
+"clips4/raccoon.mp4",
+2.0
+],
+"count": 4,
+"secs": 12
+},
+{
+"name": "2027-01-10_colors_spot-diff-colosseum",
+"account": "colors",
+"style": "spotdiff",
+"label": "Spot the difference",
+"hook": "Find 4 differences at the Colosseum in 12 seconds",
+"reveal": "How many did you find? Be honest",
+"music": "playful",
+"palette": [
+"#c9a227",
+"#1d1d1d",
+"#e9b44c",
+"#5c7a47",
+"#f4ede1"
+],
+"image": [
+"clips4/colos3.mp4",
+2.0
+],
+"count": 4,
+"secs": 12
+},
+{
+"name": "2027-01-11_suncova_baby-names-quiz",
+"account": "fun",
+"style": "quiz",
+"label": "Guess the name",
+"hook": "What's the baby called? Guess before the answer pops up",
+"reveal": "How many did you know? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"emojis": [
+"🐄",
+"➕",
+"👶"
+],
+"answer": "Calf"
+},
+{
+"emojis": [
+"🦘",
+"➕",
+"👶"
+],
+"answer": "Joey"
+},
+{
+"emojis": [
+"🐸",
+"➕",
+"👶"
+],
+"answer": "Tadpole"
+},
+{
+"emojis": [
+"🦉",
+"➕",
+"👶"
+],
+"answer": "Owlet"
+},
+{
+"emojis": [
+"🐐",
+"➕",
+"👶"
+],
+"answer": "Kid"
+}
+]
+},
+{
+"name": "2027-01-11_colors_colour-test-2",
+"account": "colors",
+"style": "colour",
+"label": "Colour test",
+"hook": "Find the different colour. Level 5 is almost impossible",
+"reveal": "What level did you reach? Comment below",
+"music": "playful",
+"palette": [
+"#264653",
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51"
+],
+"levels": [
+{
+"n": 2,
+"delta": 60,
+"color": "#e63946"
+},
+{
+"n": 3,
+"delta": 36,
+"color": "#457b9d"
+},
+{
+"n": 4,
+"delta": 22,
+"color": "#f4a261"
+},
+{
+"n": 5,
+"delta": 13,
+"color": "#9d4edd",
+"secs": 3.0
+},
+{
+"n": 6,
+"delta": 8,
+"color": "#2a9d8f",
+"secs": 3.2
+}
+]
+},
+{
+"name": "2027-01-12_suncova_find-odd-faces",
+"account": "fun",
+"style": "odd",
+"label": "Spot it",
+"hook": "Find the odd face. Level 3 is evil",
+"reveal": "Got all 3? Send this to someone who won't",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"levels": [
+{
+"base": "🐮",
+"odd": "🐷",
+"grid": [
+6,
+7
+],
+"secs": 4.0,
+"tag": "EASY"
+},
+{
+"base": "🐻",
+"odd": "🐨",
+"grid": [
+7,
+9
+],
+"secs": 4.5,
+"tag": "MEDIUM"
+},
+{
+"base": "🙈",
+"odd": "🙊",
+"grid": [
+8,
+10
+],
+"secs": 5.0,
+"tag": "HARD"
+}
+]
+},
+{
+"name": "2027-01-12_colors_emoji-city-quiz-2",
+"account": "colors",
+"style": "quiz",
+"label": "Guess the city",
+"hook": "Guess the city from 3 emojis. Round 5 is tricky",
+"reveal": "How many did you get out of 5?",
+"music": "playful",
+"palette": [
+"#264653",
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51"
+],
+"rounds": [
+{
+"emojis": [
+"🍎",
+"🚕",
+"🗽"
+],
+"answer": "New York"
+},
+{
+"emojis": [
+"☔",
+"💂",
+"🚌"
+],
+"answer": "London"
+},
+{
+"emojis": [
+"🛵",
+"⛲",
+"🍦"
+],
+"answer": "Rome"
+},
+{
+"emojis": [
+"🛶",
+"🎭",
+"🌉"
+],
+"answer": "Venice"
+},
+{
+"emojis": [
+"🏖",
+"💃",
+"⚽"
+],
+"answer": "Rio de Janeiro"
+}
+]
+},
+{
+"name": "2027-01-13_suncova_heavyweight-race",
+"account": "fun",
+"style": "race",
+"mode": "race",
+"label": "Speed race",
+"pill": "PICK YOUR RUNNER",
+"hook": "Heavyweight race at real top speeds. Pick your winner first",
+"reveal": "Did you pick the giraffe? Comment your guess",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"unit": "km/h",
+"items": [
+[
+"🦒",
+"Giraffe",
+60
+],
+[
+"🐻",
+"Grizzly bear",
+56
+],
+[
+"🦏",
+"Rhino",
+50
+],
+[
+"🐘",
+"Elephant",
+40
+],
+[
+"🦍",
+"Gorilla",
+32
+],
+[
+"🦛",
+"Hippo",
+30
+]
+]
+},
+{
+"name": "2027-01-13_colors_pause-aesthetic",
+"account": "colors",
+"style": "pause",
+"label": "Pause challenge",
+"hook": "Pause to find your aesthetic",
+"reveal": "What did you get? Comment it below",
+"music": "playful",
+"palette": [
+"#264653",
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51"
+],
+"items": [
+[
+"🌼",
+"Cottagecore",
+"Flowers and fresh bread"
+],
+[
+"🐚",
+"Coastal",
+"Linen and sea breeze"
+],
+[
+"📚",
+"Dark academia",
+"Old books and candles"
+],
+[
+"💿",
+"Y2K",
+"Glitter and flip phones"
+],
+[
+"🌿",
+"Earthy",
+"Plants everywhere"
+],
+[
+"🌸",
+"Pastel",
+"Soft pink everything"
+],
+[
+"🌃",
+"City lights",
+"Rooftops at night"
+],
+[
+"🌙",
+"Moody",
+"Dark blue and gold"
+],
+[
+"🍋",
+"Mediterranean",
+"Lemons and white walls"
+],
+[
+"❄",
+"Nordic",
+"Clean and cozy"
+],
+[
+"🍂",
+"Autumn",
+"Knits and cinnamon"
+],
+[
+"🌈",
+"Maximalist",
+"All the colours"
+]
+]
+},
+{
+"name": "2027-01-14_suncova_zoom-animals-2",
+"account": "fun",
+"style": "zoom",
+"label": "Guess the close-up",
+"hook": "Guess the animal from the close-up. Round 1 fools everyone",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"image": [
+"clips4/giraffe.mp4",
+2.0
+],
+"focus": [
+0.32,
+0.2
+],
+"answer": "Giraffe"
+},
+{
+"image": [
+"clips4/ladybug.mp4",
+2.0
+],
+"focus": [
+0.565,
+0.37
+],
+"answer": "Ladybird"
+},
+{
+"image": [
+"clips4/kingfisher.mp4",
+2.0
+],
+"focus": [
+0.52,
+0.53
+],
+"answer": "Kingfisher"
+}
+]
+},
+{
+"name": "2027-01-14_colors_zoom-places-2",
+"account": "colors",
+"style": "zoom",
+"label": "Guess the close-up",
+"hook": "Guess the place before it zooms out. Round 3 is hard",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"image": [
+"clips4/gg3.mp4",
+2.0
+],
+"focus": [
+0.28,
+0.52
+],
+"answer": "Golden Gate Bridge"
+},
+{
+"image": [
+"clips4/pyr2.mp4",
+2.0
+],
+"focus": [
+0.62,
+0.5
+],
+"answer": "Great Pyramid of Giza"
+},
+{
+"image": [
+"clips4/cappadocia.mp4",
+2.0
+],
+"focus": [
+0.37,
+0.4
+],
+"answer": "Cappadocia"
+}
+]
+},
+{
+"name": "2027-01-15_suncova_colour-test-2",
+"account": "fun",
+"style": "colour",
+"label": "Colour test",
+"hook": "Only sharp eyes reach level 5. Find the different colour",
+"reveal": "What level did you reach? Tag someone to beat you",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"levels": [
+{
+"n": 2,
+"delta": 60,
+"color": "#ffb703"
+},
+{
+"n": 3,
+"delta": 36,
+"color": "#219ebc"
+},
+{
+"n": 4,
+"delta": 22,
+"color": "#fb8500"
+},
+{
+"n": 5,
+"delta": 13,
+"color": "#8338ec",
+"secs": 3.0
+},
+{
+"n": 6,
+"delta": 8,
+"color": "#06d6a0",
+"secs": 3.2
+}
+]
+},
+{
+"name": "2027-01-15_colors_number-plates-4",
+"account": "colors",
+"style": "plates",
+"label": "Colour vision",
+"hook": "Only 1% see all 4 numbers. How many can you see?",
+"reveal": "How many did you see? Just for fun, not a medical test",
+"music": "playful",
+"palette": [
+"#d1495b",
+"#66a182",
+"#edae49",
+"#8d96a3",
+"#00798c"
+],
+"plates": [
+{
+"number": "9",
+"level": "easy"
+},
+{
+"number": "38",
+"level": "medium"
+},
+{
+"number": "73",
+"level": "hard"
+},
+{
+"number": "2",
+"level": "expert",
+"secs": 4.5
+}
+]
+},
+{
+"name": "2027-01-16_suncova_spot-diff-frog",
+"account": "fun",
+"style": "spotdiff",
+"label": "Spot the difference",
+"hook": "Find 4 differences. The frog is watching you",
+"reveal": "How many did you spot? Tag someone who'd get all 4",
+"music": "playful",
+"palette": [
+"#7fb069",
+"#f4ede1",
+"#f4a261",
+"#2a9d8f",
+"#264653"
+],
+"image": [
+"clips4/frog.mp4",
+2.0
+],
+"count": 4,
+"secs": 12
+},
+{
+"name": "2027-01-16_colors_find-odd-colours",
+"account": "colors",
+"style": "odd",
+"label": "Spot it",
+"hook": "Find the odd one out. Colour edition",
+"reveal": "How many did you find? Comment your score",
+"music": "playful",
+"palette": [
+"#264653",
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51"
+],
+"levels": [
+{
+"base": "🌻",
+"odd": "🌼",
+"grid": [
+6,
+7
+],
+"secs": 4.0,
+"tag": "EASY"
+},
+{
+"base": "🍇",
+"odd": "🫐",
+"grid": [
+7,
+9
+],
+"secs": 4.5,
+"tag": "MEDIUM"
+},
+{
+"base": "🍋",
+"odd": "🍈",
+"grid": [
+8,
+10
+],
+"secs": 5.0,
+"tag": "HARD"
+}
+]
+},
+{
+"name": "2027-01-17_suncova_guess-sound-4",
+"account": "fun",
+"style": "sound",
+"label": "Guess the sound",
+"hook": "Sound on. Guess the animal. Round 4 is the trickiest",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"sound": "sounds/dog.mp3",
+"options": [
+[
+"🐺",
+"Wolf"
+],
+[
+"🐶",
+"Dog"
+],
+[
+"🦊",
+"Fox"
+]
+],
+"answer": 1
+},
+{
+"sound": "sounds/monkey.mp3",
+"options": [
+[
+"🐒",
+"Monkey"
+],
+[
+"🦜",
+"Parrot"
+],
+[
+"🐦",
+"Bird"
+]
+],
+"answer": 0
+},
+{
+"sound": "sounds/goat.mp3",
+"options": [
+[
+"🐑",
+"Sheep"
+],
+[
+"🐐",
+"Goat"
+],
+[
+"🐄",
+"Cow"
+]
+],
+"answer": 1
+},
+{
+"sound": "sounds/seagull.mp3",
+"options": [
+[
+"🦢",
+"Swan"
+],
+[
+"🐦",
+"Seagull"
+],
+[
+"🦜",
+"Parrot"
+]
+],
+"answer": 1
+}
+]
+},
+{
+"name": "2027-01-17_colors_mountain-race",
+"account": "colors",
+"style": "race",
+"mode": "bars",
+"label": "Height race",
+"pill": "GUESS THE HIGHEST",
+"hook": "Mountain race: which peak wins? Guess before the bars stop",
+"reveal": "Did you guess the order? Tag someone who'd climb one",
+"music": "calm",
+"palette": [
+"#264653",
+"#2a9d8f",
+"#8ab17d",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#b56576",
+"#6d597a"
+],
+"unit": "metres",
+"items": [
+[
+"🗻",
+"Mount Fuji",
+3776
+],
+[
+"⛰",
+"Matterhorn",
+4478
+],
+[
+"🏔",
+"Mont Blanc",
+4806
+],
+[
+"🌋",
+"Kilimanjaro",
+5895
+],
+[
+"🏔",
+"Denali",
+6190
+],
+[
+"🏔",
+"Aconcagua",
+6961
+],
+[
+"🏔",
+"K2",
+8611
+],
+[
+"🏔",
+"Everest",
+8849
+]
+]
+},
+{
+"name": "2027-02-08_suncova_zoom-animals-3",
+"account": "fun",
+"style": "zoom",
+"label": "Guess the close-up",
+"hook": "Guess the animal before it zooms out. Round 2 is sneaky",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"image": [
+"clips4/tiger.mp4",
+2.0
+],
+"focus": [
+0.15,
+0.4
+],
+"answer": "Tiger"
+},
+{
+"image": [
+"clips4/koala.mp4",
+2.0
+],
+"focus": [
+0.47,
+0.45
+],
+"answer": "Koala"
+},
+{
+"image": [
+"clips4/snail.mp4",
+2.0
+],
+"focus": [
+0.3,
+0.35
+],
+"answer": "Snail"
+}
+]
+},
+{
+"name": "2027-02-09_suncova_zoom-animals-4",
+"account": "fun",
+"style": "zoom",
+"label": "Guess the close-up",
+"hook": "Guess the animal from the close-up. Only 1 in 10 gets all 3",
+"reveal": "How many did you get? Comment your score",
+"music": "playful",
+"palette": [
+"#2a9d8f",
+"#e9c46a",
+"#f4a261",
+"#e76f51",
+"#264653"
+],
+"rounds": [
+{
+"image": [
+"clips4/bee.mp4",
+2.0
+],
+"focus": [
+0.48,
+0.5
+],
+"answer": "Bee"
+},
+{
+"image": [
+"clips4/squirrel.mp4",
+2.0
+],
+"focus": [
+0.6,
+0.5
+],
+"answer": "Red squirrel"
+},
+{
+"image": [
+"clips4/butterfly.mp4",
+2.0
+],
+"focus": [
+0.71,
+0.38
+],
+"answer": "Butterfly"
+}
+]
+}
+]
