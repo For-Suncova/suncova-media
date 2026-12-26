@@ -1,0 +1,182 @@
+[
+{
+"name": "2027-01-01_colors_2027-plates-v2",
+"account": "colors",
+"style": "plates",
+"label": "Happy New Year",
+"hook": "Only 1% can read the first two numbers. Can you?",
+"reveal": "How many did you see? Just for fun, not a medical test",
+"music": "playful",
+"palette": [
+"#d1495b",
+"#66a182",
+"#edae49",
+"#8d96a3",
+"#00798c"
+],
+"plates": [
+{
+"number": "20",
+"level": "expert",
+"secs": 5.0
+},
+{
+"number": "27",
+"level": "hard",
+"secs": 4.5
+},
+{
+"number": "1",
+"level": "medium"
+},
+{
+"number": "96",
+"level": "easy"
+}
+]
+},
+{
+"name": "2027-01-06_colors_number-plates-3-v2",
+"account": "colors",
+"style": "plates",
+"label": "Colour vision",
+"hook": "Only 1% can see the first number. Can you?",
+"reveal": "How many did you see? Just for fun, not a medical test",
+"music": "playful",
+"palette": [
+"#e07a3f",
+"#7fb069",
+"#c98b4a",
+"#9aa65a",
+"#a9a0bc"
+],
+"plates": [
+{
+"number": "7",
+"level": "expert",
+"secs": 5.0
+},
+{
+"number": "42",
+"level": "hard",
+"secs": 4.5
+},
+{
+"number": "16",
+"level": "medium"
+},
+{
+"number": "5",
+"level": "easy"
+}
+]
+},
+{
+"name": "2027-01-15_colors_number-plates-4-v2",
+"account": "colors",
+"style": "plates",
+"label": "Colour vision",
+"hook": "Only 1% can see the first number. Can you?",
+"reveal": "How many did you see? Just for fun, not a medical test",
+"music": "playful",
+"palette": [
+"#d1495b",
+"#66a182",
+"#edae49",
+"#8d96a3",
+"#00798c"
+],
+"plates": [
+{
+"number": "2",
+"level": "expert",
+"secs": 5.0
+},
+{
+"number": "73",
+"level": "hard",
+"secs": 4.5
+},
+{
+"number": "38",
+"level": "medium"
+},
+{
+"number": "9",
+"level": "easy"
+}
+]
+},
+{
+"name": "2027-02-08_colors_number-plates-5-v2",
+"account": "colors",
+"style": "plates",
+"label": "Colour vision",
+"hook": "Only 1% can see the first number. Can you?",
+"reveal": "How many did you see? Just for fun, not a medical test",
+"music": "playful",
+"palette": [
+"#e07a3f",
+"#7fb069",
+"#c98b4a",
+"#9aa65a",
+"#a9a0bc"
+],
+"plates": [
+{
+"number": "4",
+"level": "expert",
+"secs": 5.0
+},
+{
+"number": "81",
+"level": "hard",
+"secs": 4.5
+},
+{
+"number": "25",
+"level": "medium"
+},
+{
+"number": "6",
+"level": "easy"
+}
+]
+},
+{
+"name": "2027-02-18_colors_number-plates-6-v2",
+"account": "colors",
+"style": "plates",
+"label": "Colour vision",
+"hook": "Only 1% can see the first number. Can you?",
+"reveal": "How many did you see? Just for fun, not a medical test",
+"music": "playful",
+"palette": [
+"#e07a3f",
+"#7fb069",
+"#c98b4a",
+"#9aa65a",
+"#a9a0bc"
+],
+"plates": [
+{
+"number": "8",
+"level": "expert",
+"secs": 5.0
+},
+{
+"number": "90",
+"level": "hard",
+"secs": 4.5
+},
+{
+"number": "47",
+"level": "medium"
+},
+{
+"number": "3",
+"level": "easy"
+}
+]
+}
+]
