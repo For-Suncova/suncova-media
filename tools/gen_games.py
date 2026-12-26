@@ -313,7 +313,7 @@ def fmt_race(r, rng):
             cx = 40 + cw * (k + 0.5); hv = min(it[2], vmax * tt / T); h = hmax * hv / vmax
             d.rounded_rectangle([cx - cw * 0.31, base_y - h, cx + cw * 0.31, base_y], radius=10, fill=cols[k % len(cols)])
             if h > 2:
-                lab = f"{hv:,.0f}"; d.text((cx - d.textlength(lab, font=fsmall) / 2, base_y - h - 34), lab, font=fsmall, fill=INK)
+                lab = f"{hv:,.0f}" if hv >= 10 else f"{hv:.2f}".rstrip("0").rstrip("."); d.text((cx - d.textlength(lab, font=fsmall) / 2, base_y - h - 34), lab, font=fsmall, fill=INK)
         if tt >= T: centred(d, 112, f"in {unit}", fsmall, (120, 100, 60), 4)
         return im
     segs = [(0, 2.0, draw(0), "hook", None),
